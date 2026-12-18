@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "critshift",
+  "version": "1.0.0",
+  "name": "Crit Shift",
+  "description": "Briefly taps sneak when you land a critical hit.",
+  "authors": ["aronovro"],
+  "icon": "assets/critshift/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.critshift.CritShiftMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
